@@ -1,39 +1,29 @@
 {
-  "name": "Musiklexikon",
-  "short_name": "Musiklexikon",
-  "description": "Komponisten, Werke, Orte, Epochen und Jahre – verknüpft und offline nutzbar.",
-  "lang": "de",
-  "dir": "ltr",
-  "start_url": "./",
-  "scope": "./",
-  "id": "./",
-  "display": "standalone",
-  "orientation": "any",
-  "background_color": "#f3f2ef",
-  "theme_color": "#1c2130",
-  "categories": [
-    "education",
-    "music",
-    "books"
-  ],
-  "icons": [
-    {
-      "src": "icons/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "icons/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "icons/icon-maskable-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
-    }
-  ]
+ "name": "Musiklexikon",
+ "short_name": "Musiklexikon",
+ "lang": "de",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#1d3557",
+ "theme_color": "#1d3557",
+ "description": "Zweisprachiges Musiklexikon (Deutsch/Französisch): Komponisten, Werke, Orte, Epochen",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
 }
